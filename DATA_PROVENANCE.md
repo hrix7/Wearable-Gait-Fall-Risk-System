@@ -10,3 +10,6 @@ Dependencies are pinned in requirements.txt. Retain the source commit, config.js
 
 
 November 28 diagnostic extension: Prominence-minus-fixed-height F1 on identical flattened-gap noise realizations, separately against nominal/present reference events; signed descriptive ranges, direction counts and defined-pair counts. Noise seeds are not human participants; no population interval or detector selection. Existing primary generator, seeds and detector/model settings are unchanged.
+
+
+November 29 extension: Report paired prominence-minus-fixed-height timing MAE separately for nominal/present gap references. Matched-event sets may differ between detectors, so interpret with F1/miss/extra counts; undefined errors are not zeros. Primary generator, model/detector settings and seeds unchanged.

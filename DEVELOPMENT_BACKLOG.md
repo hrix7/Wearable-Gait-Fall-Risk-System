@@ -80,3 +80,13 @@ Paired detector comparison. Prominence-minus-fixed-height F1 on identical flatte
 
 1. Review these conditional diagnostics before expanding experiments; keep descriptive scenarios separate from statistical uncertainty.
 2. Review exact public release/terms/checksums and participant mapping before real-data integration.
+
+
+## Completed — 2026-11-29
+
+Paired conditional timing errors. Report paired prominence-minus-fixed-height timing MAE separately for nominal/present gap references. Matched-event sets may differ between detectors, so interpret with F1/miss/extra counts; undefined errors are not zeros.
+
+## Next ordered work
+
+1. Review conditional strata and failure patterns before changing methods; avoid selecting favorable scenarios.
+2. Review exact public-data release/terms/checksums/participant mapping before integration.
