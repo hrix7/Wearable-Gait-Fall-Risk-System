@@ -90,3 +90,13 @@ Paired conditional timing errors. Report paired prominence-minus-fixed-height ti
 
 1. Review conditional strata and failure patterns before changing methods; avoid selecting favorable scenarios.
 2. Review exact public-data release/terms/checksums/participant mapping before integration.
+
+
+## Completed — 2026-11-30
+
+Preserve matching cost and timing range. Exact rational accumulation of measured absolute errors preserves the secondary matching objective without floating sum overflow; statistics.mean keeps a representable timing MAE finite. Reject boolean timestamps/tolerance. This remains ordered one-to-one synthetic event evaluation, not participant validation.
+
+## Current ordered next work
+
+1. Review numerical-domain and residual/model-mismatch limits before expanding scenarios.
+2. Review exact public release/terms/checksums and participant mapping before real-data ingestion.

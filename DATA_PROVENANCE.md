@@ -13,3 +13,6 @@ November 28 diagnostic extension: Prominence-minus-fixed-height F1 on identical 
 
 
 November 29 extension: Report paired prominence-minus-fixed-height timing MAE separately for nominal/present gap references. Matched-event sets may differ between detectors, so interpret with F1/miss/extra counts; undefined errors are not zeros. Primary generator, model/detector settings and seeds unchanged.
+
+
+November 30 numerical correction: Exact rational accumulation of measured absolute errors preserves the secondary matching objective without floating sum overflow; statistics.mean keeps a representable timing MAE finite. Reject boolean timestamps/tolerance. This remains ordered one-to-one synthetic event evaluation, not participant validation. Generator inputs, primary data and predeclared seeds remain unchanged.

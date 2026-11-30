@@ -85,3 +85,10 @@ Pre-push evidence: 47 full-suite tests passed; pipeline generation and independe
 Report paired prominence-minus-fixed-height timing MAE separately for nominal/present gap references. Matched-event sets may differ between detectors, so interpret with F1/miss/extra counts; undefined errors are not zeros. Independent boundary/oracle tests added. Actual full-suite/artifact validation recorded below before publication.
 
 Pre-push evidence: 49 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated data bytes unchanged; platform floating-point differences in diagnostics remain distinct from source changes.
+
+
+## 2026-11-30 — Preserve matching cost and timing range
+
+Exact rational accumulation of measured absolute errors preserves the secondary matching objective without floating sum overflow; statistics.mean keeps a representable timing MAE finite. Reject boolean timestamps/tolerance. This remains ordered one-to-one synthetic event evaluation, not participant validation. Independent analytic/boundary tests added. Full-suite and artifact validation recorded before publication.
+
+Pre-push validation: 52 full tests passed; pipeline generation and independent --verify passed; git diff --check passed. Primary generated data bytes unchanged.

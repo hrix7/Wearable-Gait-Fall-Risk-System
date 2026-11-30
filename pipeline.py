@@ -7,6 +7,8 @@ import json
 import math
 from pathlib import Path
 import random
+import statistics
+from fractions import Fraction
 import sys
 
 ROOT = Path(__file__).resolve().parent
@@ -25,7 +27,7 @@ def digest(data):
 
 def ordered_times(values):
     values = list(values)
-    if any(not math.isfinite(v) or v < 0 for v in values) or any(b <= a for a,b in zip(values,values[1:])):
+    if any(isinstance(v,bool) or not isinstance(v,(int,float)) or not math.isfinite(v) or v < 0 for v in values) or any(b <= a for a,b in zip(values,values[1:])):
         raise ValueError('event times must be finite, nonnegative and strictly increasing')
     return values
 
@@ -33,18 +35,18 @@ def ordered_times(values):
 def match_events(reference, detected, tolerance):
     """Ordered one-to-one alignment: maximize matches, then minimize total error."""
     ref,det = ordered_times(reference),ordered_times(detected)
-    if not math.isfinite(tolerance) or tolerance < 0:
+    if isinstance(tolerance,bool) or not isinstance(tolerance,(int,float)) or not math.isfinite(tolerance) or tolerance < 0:
         raise ValueError('tolerance must be finite and nonnegative')
     # Store (match_count, negative_error, matched_index_pairs). Deterministic
     # tie handling preserves the first equally optimal ordered alignment.
-    dp = [[(0,0.0,()) for _ in range(len(det)+1)] for _ in range(len(ref)+1)]
+    dp = [[(0,Fraction(0),()) for _ in range(len(det)+1)] for _ in range(len(ref)+1)]
     for i in range(1,len(ref)+1):
         for j in range(1,len(det)+1):
             choices = [dp[i-1][j],dp[i][j-1]]
             error = abs(ref[i-1]-det[j-1])
             if error <= tolerance:
                 count,neg_error,pairs = dp[i-1][j-1]
-                choices.append((count+1,neg_error-error,pairs+((i-1,j-1),)))
+                choices.append((count+1,neg_error-Fraction(error),pairs+((i-1,j-1),)))
             dp[i][j] = max(choices,key=lambda x:(x[0],x[1]))
     return list(dp[-1][-1][2])
 
@@ -57,7 +59,7 @@ def event_metrics(reference, detected, tolerance):
     return dict(true_positives=tp,false_positives=len(det)-tp,false_negatives=len(ref)-tp,
                 precision=tp/len(det) if det else None,recall=tp/len(ref) if ref else None,
                 f1=2*tp/(len(ref)+len(det)) if ref or det else None,
-                timing_mae_seconds=sum(errors)/tp if tp else None)
+                timing_mae_seconds=statistics.mean(errors) if tp else None)
 
 
 def validate(config):
