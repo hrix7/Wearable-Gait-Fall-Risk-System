@@ -62,6 +62,17 @@ def event_metrics(reference, detected, tolerance):
                 timing_mae_seconds=statistics.mean(errors) if tp else None)
 
 
+def shared_reference_timing(reference,first,second,tolerance):
+    ref,a,b=ordered_times(reference),ordered_times(first),ordered_times(second)
+    left={i:abs(ref[i]-a[j]) for i,j in match_events(ref,a,tolerance)}
+    right={i:abs(ref[i]-b[j]) for i,j in match_events(ref,b,tolerance)}
+    shared=sorted(left.keys()&right.keys())
+    return dict(shared_reference_count=len(shared),first_matched_count=len(left),second_matched_count=len(right),
+                first_mae_seconds=statistics.mean(left[i] for i in shared) if shared else None,
+                second_mae_seconds=statistics.mean(right[i] for i in shared) if shared else None,
+                mean_first_minus_second_seconds=statistics.mean(left[i]-right[i] for i in shared) if shared else None)
+
+
 def validate(config):
     for name in ('sample_rate_hz','duration_seconds','pulse_amplitude_g','pulse_width_seconds',
                  'min_interval_seconds','prominence_g','match_tolerance_seconds'):
@@ -188,11 +199,15 @@ def noise_replicate_probe(config,cadence,noise,seeds=None):
         gap_idx=detect_steps(gap,fs,config['min_interval_seconds'],config['prominence_g']).tolist()
         present=[t for t in truth if not start<=t<end]
         gap_baseline=fixed_height_baseline(gap,fs,config['min_interval_seconds'])
-        gap_record=dict(fixed_height_nominal_metrics=event_metrics(truth,[i/fs for i in gap_baseline],config['match_tolerance_seconds']),fixed_height_present_metrics=event_metrics(present,[i/fs for i in gap_baseline],config['match_tolerance_seconds']),signal_sha256=digest(encode(gap)),nominal_reference_count=len(truth),present_reference_count=len(present),nominal_metrics=event_metrics(truth,[i/fs for i in gap_idx],config['match_tolerance_seconds']),present_metrics=event_metrics(present,[i/fs for i in gap_idx],config['match_tolerance_seconds']))
+        gap_record=dict(shared_timing={name:shared_reference_timing(ref,[i/fs for i in gap_idx],[i/fs for i in gap_baseline],config['match_tolerance_seconds']) for name,ref in [('nominal',truth),('present',present)]},fixed_height_nominal_metrics=event_metrics(truth,[i/fs for i in gap_baseline],config['match_tolerance_seconds']),fixed_height_present_metrics=event_metrics(present,[i/fs for i in gap_baseline],config['match_tolerance_seconds']),signal_sha256=digest(encode(gap)),nominal_reference_count=len(truth),present_reference_count=len(present),nominal_metrics=event_metrics(truth,[i/fs for i in gap_idx],config['match_tolerance_seconds']),present_metrics=event_metrics(present,[i/fs for i in gap_idx],config['match_tolerance_seconds']))
         records.append(dict(gap=gap_record,seed=seed,signal_sha256=digest(encode(x)),motion_signal_sha256=digest(encode(motion)),motion_f1=motion_metrics['f1'],metrics=event_metrics(truth,[i/fs for i in idx],config['match_tolerance_seconds'])))
     values=[row['metrics']['f1'] for row in records];defined=[v for v in values if v is not None]
     deltas=[row['metrics']['f1']-row['motion_f1'] for row in records if row['metrics']['f1'] is not None and row['motion_f1'] is not None]
-    return dict(gap_timing_comparison=paired_timing_summary(records),gap_detector_comparison=paired_detector_summary(records),gap_paired_delta=paired_gap_summary(records),motion_paired_delta=dict(defined_pairs=len(deltas),mean_original_minus_motion=sum(deltas)/len(deltas) if deltas else None,minimum=min(deltas) if deltas else None,maximum=max(deltas) if deltas else None),cadence_spm=cadence,noise_sd_g=noise,replicates=records,defined_f1_count=len(defined),f1_mean=sum(defined)/len(defined) if defined else None,f1_min=min(defined) if defined else None,f1_max=max(defined) if defined else None)
+    shared_summary={}
+    for name in ('nominal','present'):
+        values=[x['gap']['shared_timing'][name]['mean_first_minus_second_seconds'] for x in records if x['gap']['shared_timing'][name]['shared_reference_count']>0]
+        shared_summary[name]=dict(defined_noise_pairs=len(values),mean_prominence_minus_fixed_height_seconds=statistics.mean(values) if values else None,shared_matches_over_noise_realizations=sum(x['gap']['shared_timing'][name]['shared_reference_count'] for x in records))
+    return dict(shared_event_timing_comparison=shared_summary,shared_timing_scope='Same matched reference events within each noise realization; descriptive mean of defined per-realization differences. Repeated synthetic events are not independent participants; inspect F1/miss/extra counts too.',gap_timing_comparison=paired_timing_summary(records),gap_detector_comparison=paired_detector_summary(records),gap_paired_delta=paired_gap_summary(records),motion_paired_delta=dict(defined_pairs=len(deltas),mean_original_minus_motion=sum(deltas)/len(deltas) if deltas else None,minimum=min(deltas) if deltas else None,maximum=max(deltas) if deltas else None),cadence_spm=cadence,noise_sd_g=noise,replicates=records,defined_f1_count=len(defined),f1_mean=sum(defined)/len(defined) if defined else None,f1_min=min(defined) if defined else None,f1_max=max(defined) if defined else None)
 
 def experiment():
     config_bytes=(ROOT/'config.json').read_bytes();config=json.loads(config_bytes);validate(config)

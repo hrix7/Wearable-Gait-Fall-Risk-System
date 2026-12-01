@@ -100,3 +100,13 @@ Preserve matching cost and timing range. Exact rational accumulation of measured
 
 1. Review numerical-domain and residual/model-mismatch limits before expanding scenarios.
 2. Review exact public release/terms/checksums and participant mapping before real-data ingestion.
+
+
+## Completed — 2026-12-01
+
+Shared-event timing comparison. Match both detectors independently, then intersect reference-event indices before comparing their timing errors on flattened-gap scenarios. Preserve per-detector matched counts and undefined disjoint cases; descriptive mean across predeclared noise realizations, not participant uncertainty. Existing own-match metrics and F1 remain visible.
+
+## Next ordered work
+
+1. Review these fixed comparisons and model assumptions before expanding methods.
+2. Review exact public release/terms/checksums and participant mapping before real-data integration.

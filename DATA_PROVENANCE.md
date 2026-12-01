@@ -16,3 +16,6 @@ November 29 extension: Report paired prominence-minus-fixed-height timing MAE se
 
 
 November 30 numerical correction: Exact rational accumulation of measured absolute errors preserves the secondary matching objective without floating sum overflow; statistics.mean keeps a representable timing MAE finite. Reject boolean timestamps/tolerance. This remains ordered one-to-one synthetic event evaluation, not participant validation. Generator inputs, primary data and predeclared seeds remain unchanged.
+
+
+December 1 method extension: Match both detectors independently, then intersect reference-event indices before comparing their timing errors on flattened-gap scenarios. Preserve per-detector matched counts and undefined disjoint cases; descriptive mean across predeclared noise realizations, not participant uncertainty. Existing own-match metrics and F1 remain visible. Primary generated inputs and source seeds unchanged.

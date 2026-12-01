@@ -4905,6 +4905,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.005641025641026019,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.005641025641026019,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.005641025641026019,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.005641025641026019,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "f24ddc06b7bb0b17aeaa42b6d42c5aa0c60034938503446784c569aff802afa8"
           },
           "metrics": {
@@ -4961,6 +4979,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.006153846153846543,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.006153846153846543,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.006153846153846543,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.006153846153846543,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "16f96876d06c255fe246866e2d32a804bf9ed80d941bb5db7ccf52da001005f6"
           },
           "metrics": {
@@ -5017,6 +5053,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.005641025641026019,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.005641025641026019,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.005641025641026019,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.005641025641026019,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "1881161c4c0305fdee745e4132e5a96774b88fa4af521184b17720c6a10b4f27"
           },
           "metrics": {
@@ -5073,6 +5127,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.006153846153846476,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.006153846153846476,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.006153846153846476,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.006153846153846476,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "b6c5a854df5d9202e170b27257c7ff70eab87a8b769d64a9412e60ec34ce4e06"
           },
           "metrics": {
@@ -5129,6 +5201,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.006153846153846476,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.006153846153846476,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.006153846153846476,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.006153846153846476,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "32b8ff1642369221c252846792d80b36fa0c4d8e6280a69ba594394fffc02995"
           },
           "metrics": {
@@ -5185,6 +5275,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.005641025641026019,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.005641025641026019,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.005641025641026019,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.005641025641026019,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "b28c9feff5201ce65bf3bed47ade80e7936df5dcb174e49e378bbf5848423fbc"
           },
           "metrics": {
@@ -5241,6 +5349,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.006153846153846612,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.006153846153846612,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.006153846153846612,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.006153846153846612,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "3742af1f5acdf6846f7656e91310d134b715ed2dc2cb6eedab1985fa11988299"
           },
           "metrics": {
@@ -5297,6 +5423,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.005641025641026019,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.005641025641026019,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.005641025641026019,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.005641025641026019,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "fd2d023158ac50a9e08b405594935e9a5aaf12abc8c2b947dc60f43bfd6d873d"
           },
           "metrics": {
@@ -5353,6 +5497,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.006153846153846527,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.006153846153846527,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.006153846153846527,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.006153846153846527,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "2d6cfe9bc674e56661c6ca5dc950cb8a747713fdd3e41bd6e19f4ccff2137fd2"
           },
           "metrics": {
@@ -5409,6 +5571,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.005641025641026019,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.005641025641026019,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.005641025641026019,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.005641025641026019,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "1ea21a9f14d7925882a2d7d23949ce4c914821cee2848d99ff6c61d4b79a84a3"
           },
           "metrics": {
@@ -5425,7 +5605,20 @@
           "seed": 2738,
           "signal_sha256": "fe247e4fd9e6cce3dd907d0f3e2326560c30f8e144deb5ee99e404bb5466ea39"
         }
-      ]
+      ],
+      "shared_event_timing_comparison": {
+        "nominal": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": 0.0,
+          "shared_matches_over_noise_realizations": 260
+        },
+        "present": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": 0.0,
+          "shared_matches_over_noise_realizations": 260
+        }
+      },
+      "shared_timing_scope": "Same matched reference events within each noise realization; descriptive mean of defined per-realization differences. Repeated synthetic events are not independent participants; inspect F1/miss/extra counts too."
     },
     {
       "cadence_spm": 90,
@@ -5532,6 +5725,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.018405797101449538,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.020579710144927627,
+                "second_mae_seconds": 0.038985507246377164,
+                "second_matched_count": 23,
+                "shared_reference_count": 23
+              },
+              "present": {
+                "first_mae_seconds": 0.018405797101449538,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.020579710144927627,
+                "second_mae_seconds": 0.038985507246377164,
+                "second_matched_count": 23,
+                "shared_reference_count": 23
+              }
+            },
             "signal_sha256": "8d8b89abf3659aca8c0a881763aa99772b2443ce80ec4eab22b66d5a689337a3"
           },
           "metrics": {
@@ -5588,6 +5799,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.015833333333333616,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.012222222222222337,
+                "second_mae_seconds": 0.028055555555555955,
+                "second_matched_count": 24,
+                "shared_reference_count": 24
+              },
+              "present": {
+                "first_mae_seconds": 0.015833333333333616,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.012222222222222337,
+                "second_mae_seconds": 0.028055555555555955,
+                "second_matched_count": 24,
+                "shared_reference_count": 24
+              }
+            },
             "signal_sha256": "94d47d1e95d5d4067537228915af2698775059e7d6b1443ae5a2392e18476299"
           },
           "metrics": {
@@ -5644,6 +5873,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.008840579710145431,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.010434782608695497,
+                "second_mae_seconds": 0.019275362318840927,
+                "second_matched_count": 23,
+                "shared_reference_count": 23
+              },
+              "present": {
+                "first_mae_seconds": 0.008840579710145431,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.010434782608695497,
+                "second_mae_seconds": 0.019275362318840927,
+                "second_matched_count": 23,
+                "shared_reference_count": 23
+              }
+            },
             "signal_sha256": "b553c44cd56f98773ca19e60810e9c266a84fd3b39f78652e812c1d7446ebf6d"
           },
           "metrics": {
@@ -5700,6 +5947,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.011866666666666772,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.024533333333333403,
+                "second_mae_seconds": 0.036400000000000175,
+                "second_matched_count": 25,
+                "shared_reference_count": 25
+              },
+              "present": {
+                "first_mae_seconds": 0.011866666666666772,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.024533333333333403,
+                "second_mae_seconds": 0.036400000000000175,
+                "second_matched_count": 25,
+                "shared_reference_count": 25
+              }
+            },
             "signal_sha256": "c283de45e8593b211f10dd581e9eddfe51d4495365a42a1441f0ec0d243c7c32"
           },
           "metrics": {
@@ -5756,6 +6021,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01361111111111149,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.019444444444444375,
+                "second_mae_seconds": 0.033055555555555866,
+                "second_matched_count": 24,
+                "shared_reference_count": 24
+              },
+              "present": {
+                "first_mae_seconds": 0.01361111111111149,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.019444444444444375,
+                "second_mae_seconds": 0.033055555555555866,
+                "second_matched_count": 24,
+                "shared_reference_count": 24
+              }
+            },
             "signal_sha256": "43205a41678ba33aeb07fa6341d10e85062a03e7d5b94a2cea76697694cbd1b8"
           },
           "metrics": {
@@ -5812,6 +6095,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01611111111111142,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.010555555555555707,
+                "second_mae_seconds": 0.026666666666667126,
+                "second_matched_count": 24,
+                "shared_reference_count": 24
+              },
+              "present": {
+                "first_mae_seconds": 0.01611111111111142,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.010555555555555707,
+                "second_mae_seconds": 0.026666666666667126,
+                "second_matched_count": 24,
+                "shared_reference_count": 24
+              }
+            },
             "signal_sha256": "9b1459604edf43e00af06d29c697a1426ef5b7e1ba63446dbe760c1302c240b7"
           },
           "metrics": {
@@ -5868,6 +6169,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01790123456790146,
+                "first_matched_count": 27,
+                "mean_first_minus_second_seconds": -0.016790123456790425,
+                "second_mae_seconds": 0.034691358024691886,
+                "second_matched_count": 27,
+                "shared_reference_count": 27
+              },
+              "present": {
+                "first_mae_seconds": 0.013846153846154122,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.017435897435897747,
+                "second_mae_seconds": 0.03128205128205187,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "e189640d4c498d4dcbdfcd9739fc10fe51ad4a957bb37220f82a424a5de7ac67"
           },
           "metrics": {
@@ -5924,6 +6243,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01600000000000009,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.01733333333333356,
+                "second_mae_seconds": 0.03333333333333365,
+                "second_matched_count": 20,
+                "shared_reference_count": 20
+              },
+              "present": {
+                "first_mae_seconds": 0.01600000000000009,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.01733333333333356,
+                "second_mae_seconds": 0.03333333333333365,
+                "second_matched_count": 20,
+                "shared_reference_count": 20
+              }
+            },
             "signal_sha256": "a8c5d1b76b033fb654f4f9e907b1e9edbd20498421df38477c9602c6f0234413"
           },
           "metrics": {
@@ -5980,6 +6317,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.019333333333333435,
+                "first_matched_count": 27,
+                "mean_first_minus_second_seconds": -0.015733333333333467,
+                "second_mae_seconds": 0.0350666666666669,
+                "second_matched_count": 25,
+                "shared_reference_count": 25
+              },
+              "present": {
+                "first_mae_seconds": 0.015833333333333505,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.016388888888889026,
+                "second_mae_seconds": 0.032222222222222534,
+                "second_matched_count": 24,
+                "shared_reference_count": 24
+              }
+            },
             "signal_sha256": "fbc243488f0fa4b3668a76c3ffa5ed93437e7a8b087bb4287019866e5f3618e0"
           },
           "metrics": {
@@ -6036,6 +6391,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.014927536231884432,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.014492753623188527,
+                "second_mae_seconds": 0.02942028985507296,
+                "second_matched_count": 23,
+                "shared_reference_count": 23
+              },
+              "present": {
+                "first_mae_seconds": 0.014927536231884432,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.014492753623188527,
+                "second_mae_seconds": 0.02942028985507296,
+                "second_matched_count": 23,
+                "shared_reference_count": 23
+              }
+            },
             "signal_sha256": "22fb40cb009f1de4c05774d67c39229daa3145ef8efe0b4a8341ecd1fd592420"
           },
           "metrics": {
@@ -6052,7 +6425,20 @@
           "seed": 2738,
           "signal_sha256": "43810fb7dc656564f8b14d0a5239ee4470185872e0c7b03a067b3b6334ae5afc"
         }
-      ]
+      ],
+      "shared_event_timing_comparison": {
+        "nominal": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.016211959205582493,
+          "shared_matches_over_noise_realizations": 238
+        },
+        "present": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.01634209215904878,
+          "shared_matches_over_noise_realizations": 236
+        }
+      },
+      "shared_timing_scope": "Same matched reference events within each noise realization; descriptive mean of defined per-realization differences. Repeated synthetic events are not independent participants; inspect F1/miss/extra counts too."
     },
     {
       "cadence_spm": 90,
@@ -6159,6 +6545,24 @@
               "true_positives": 24
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.022121212121212642,
+                "first_matched_count": 24,
+                "mean_first_minus_second_seconds": -0.04454545454545398,
+                "second_mae_seconds": 0.06666666666666662,
+                "second_matched_count": 24,
+                "shared_reference_count": 22
+              },
+              "present": {
+                "first_mae_seconds": 0.022121212121212642,
+                "first_matched_count": 24,
+                "mean_first_minus_second_seconds": -0.04454545454545398,
+                "second_mae_seconds": 0.06666666666666662,
+                "second_matched_count": 24,
+                "shared_reference_count": 22
+              }
+            },
             "signal_sha256": "a9eb17911623262975a13597218faab6c76d064887ebfdf10cb5af1846a2e46d"
           },
           "metrics": {
@@ -6215,6 +6619,24 @@
               "true_positives": 24
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.036666666666666764,
+                "first_matched_count": 25,
+                "mean_first_minus_second_seconds": -0.025079365079365215,
+                "second_mae_seconds": 0.06174603174603198,
+                "second_matched_count": 23,
+                "shared_reference_count": 21
+              },
+              "present": {
+                "first_mae_seconds": 0.03333333333333351,
+                "first_matched_count": 24,
+                "mean_first_minus_second_seconds": -0.026333333333333476,
+                "second_mae_seconds": 0.05966666666666699,
+                "second_matched_count": 22,
+                "shared_reference_count": 20
+              }
+            },
             "signal_sha256": "8d6537a71addca27f55ac971d884e570117d0411f4f643071d907e90020ea0af"
           },
           "metrics": {
@@ -6271,6 +6693,24 @@
               "true_positives": 24
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.02818181818181863,
+                "first_matched_count": 24,
+                "mean_first_minus_second_seconds": -0.03515151515151485,
+                "second_mae_seconds": 0.06333333333333348,
+                "second_matched_count": 23,
+                "shared_reference_count": 22
+              },
+              "present": {
+                "first_mae_seconds": 0.02818181818181863,
+                "first_matched_count": 24,
+                "mean_first_minus_second_seconds": -0.03515151515151485,
+                "second_mae_seconds": 0.06333333333333348,
+                "second_matched_count": 23,
+                "shared_reference_count": 22
+              }
+            },
             "signal_sha256": "b4d2018c2c54065e5ebe220d4084d62f3ee8c33c04a6a3f5a73356f57ed3d9c1"
           },
           "metrics": {
@@ -6327,6 +6767,24 @@
               "true_positives": 25
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.032608695652173905,
+                "first_matched_count": 25,
+                "mean_first_minus_second_seconds": -0.016521739130434757,
+                "second_mae_seconds": 0.04913043478260866,
+                "second_matched_count": 24,
+                "shared_reference_count": 23
+              },
+              "present": {
+                "first_mae_seconds": 0.032608695652173905,
+                "first_matched_count": 25,
+                "mean_first_minus_second_seconds": -0.016521739130434757,
+                "second_mae_seconds": 0.04913043478260866,
+                "second_matched_count": 24,
+                "shared_reference_count": 23
+              }
+            },
             "signal_sha256": "914421845ba8b0972b9a44bd6e90800b952ea8399010298a3e000a55b22f13c3"
           },
           "metrics": {
@@ -6383,6 +6841,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.02304347826086999,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.02492753623188377,
+                "second_mae_seconds": 0.04797101449275376,
+                "second_matched_count": 23,
+                "shared_reference_count": 23
+              },
+              "present": {
+                "first_mae_seconds": 0.02304347826086999,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.02492753623188377,
+                "second_mae_seconds": 0.04797101449275376,
+                "second_matched_count": 23,
+                "shared_reference_count": 23
+              }
+            },
             "signal_sha256": "0c9d1eff317eefef738263c750abe934eb7d507e5bbbb1e74f33a25967c98d10"
           },
           "metrics": {
@@ -6439,6 +6915,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.040000000000000056,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.014333333333333375,
+                "second_mae_seconds": 0.054333333333333435,
+                "second_matched_count": 20,
+                "shared_reference_count": 20
+              },
+              "present": {
+                "first_mae_seconds": 0.040000000000000056,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.014333333333333375,
+                "second_mae_seconds": 0.054333333333333435,
+                "second_matched_count": 20,
+                "shared_reference_count": 20
+              }
+            },
             "signal_sha256": "03fccbc595408a1718fe709366987224df29e2a24645088ee2e179d186847127"
           },
           "metrics": {
@@ -6495,6 +6989,24 @@
               "true_positives": 26
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.023913043478261314,
+                "first_matched_count": 27,
+                "mean_first_minus_second_seconds": -0.022318840579709863,
+                "second_mae_seconds": 0.04623188405797118,
+                "second_matched_count": 23,
+                "shared_reference_count": 23
+              },
+              "present": {
+                "first_mae_seconds": 0.023913043478261314,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.022318840579709863,
+                "second_mae_seconds": 0.04623188405797118,
+                "second_matched_count": 23,
+                "shared_reference_count": 23
+              }
+            },
             "signal_sha256": "507a1aeaf432862c36ed397233deaeafcc1b3ab2d6cb492d8678e565b3831d60"
           },
           "metrics": {
@@ -6551,6 +7063,24 @@
               "true_positives": 21
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.02490196078431392,
+                "first_matched_count": 21,
+                "mean_first_minus_second_seconds": -0.05882352941176471,
+                "second_mae_seconds": 0.08372549019607864,
+                "second_matched_count": 22,
+                "shared_reference_count": 17
+              },
+              "present": {
+                "first_mae_seconds": 0.02490196078431392,
+                "first_matched_count": 21,
+                "mean_first_minus_second_seconds": -0.05882352941176471,
+                "second_mae_seconds": 0.08372549019607864,
+                "second_matched_count": 22,
+                "shared_reference_count": 17
+              }
+            },
             "signal_sha256": "8a3787f045fcd5c7def8b88a0c833f3363ba9c99862a7163cb791f16247e5ef6"
           },
           "metrics": {
@@ -6607,6 +7137,24 @@
               "true_positives": 23
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.024035087719298298,
+                "first_matched_count": 24,
+                "mean_first_minus_second_seconds": -0.02491228070175421,
+                "second_mae_seconds": 0.0489473684210525,
+                "second_matched_count": 22,
+                "shared_reference_count": 19
+              },
+              "present": {
+                "first_mae_seconds": 0.019629629629629775,
+                "first_matched_count": 23,
+                "mean_first_minus_second_seconds": -0.02629629629629611,
+                "second_mae_seconds": 0.045925925925925884,
+                "second_matched_count": 21,
+                "shared_reference_count": 18
+              }
+            },
             "signal_sha256": "903a664029bf9664191719b8ee32540ca9e019f84a05545e9ff37d36596847c8"
           },
           "metrics": {
@@ -6663,6 +7211,24 @@
               "true_positives": 25
             },
             "present_reference_count": 26,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.02391304347826122,
+                "first_matched_count": 26,
+                "mean_first_minus_second_seconds": -0.020289855072463826,
+                "second_mae_seconds": 0.044202898550725046,
+                "second_matched_count": 24,
+                "shared_reference_count": 23
+              },
+              "present": {
+                "first_mae_seconds": 0.02391304347826122,
+                "first_matched_count": 25,
+                "mean_first_minus_second_seconds": -0.020289855072463826,
+                "second_mae_seconds": 0.044202898550725046,
+                "second_matched_count": 24,
+                "shared_reference_count": 23
+              }
+            },
             "signal_sha256": "6414231214abf629c2585e31d54767b98e8af53323eadc32cf285cb556d7cdd6"
           },
           "metrics": {
@@ -6679,7 +7245,20 @@
           "seed": 2738,
           "signal_sha256": "26c96dede99aa6b160292223b5baa4ff5d6f9704f1e315fd36bdea46eb995114"
         }
-      ]
+      ],
+      "shared_event_timing_comparison": {
+        "nominal": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.028690344923767857,
+          "shared_matches_over_noise_realizations": 213
+        },
+        "present": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.02895414330861887,
+          "shared_matches_over_noise_realizations": 211
+        }
+      },
+      "shared_timing_scope": "Same matched reference events within each noise realization; descriptive mean of defined per-realization differences. Repeated synthetic events are not independent participants; inspect F1/miss/extra counts too."
     },
     {
       "cadence_spm": 120,
@@ -6786,6 +7365,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "88f9d67de89aefe269f3291e2c0f89227d441f6d59b71d71a65d7e6e4932fc5d"
           },
           "metrics": {
@@ -6842,6 +7439,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "2bfa8a675eea9a5f5828d21580875d53ae09d4e9d1521ab37880efc5203e0036"
           },
           "metrics": {
@@ -6898,6 +7513,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "c69ee835447e8e7d018726bc937798d24ef78f828588d61bec3265a836f499c8"
           },
           "metrics": {
@@ -6954,6 +7587,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "6b6b1639232cf46c434fbb3a1f7da09b66dcbd10253dd7fe7770f247abcc95cf"
           },
           "metrics": {
@@ -7010,6 +7661,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "a600db23c9cb2bcb6b7d19441171ffa05731e17e4d0bd768ca44dc8c516bd103"
           },
           "metrics": {
@@ -7066,6 +7735,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "a3dd03c3f72bfe3e8b9ee86c4ad83ba4ca908304739739a2e000c00bc030bac6"
           },
           "metrics": {
@@ -7122,6 +7809,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "eea76ed7377d204bef394c91175a22ca15798f09bee2ca0e5fbb92d46797f4ab"
           },
           "metrics": {
@@ -7178,6 +7883,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "8fb9df14d6e8c3f25866055d7fd88e9c10e4bd8530d4e118902972226dd9df7d"
           },
           "metrics": {
@@ -7234,6 +7957,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "7ab72eff5d1d994814aa047dc454c44a4ca58ab0af10c6e1d14d34d762248485"
           },
           "metrics": {
@@ -7290,6 +8031,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000172,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000172,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "38fcd5d902e5feca9785c7c7cec20051d51b6a3a9cd8b36b7731d9ab50c69307"
           },
           "metrics": {
@@ -7306,7 +8065,20 @@
           "seed": 2738,
           "signal_sha256": "639835b5f24e17b5eaca61425496005bfa9f694db043b1f20a96bc934718b85c"
         }
-      ]
+      ],
+      "shared_event_timing_comparison": {
+        "nominal": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": 0.0,
+          "shared_matches_over_noise_realizations": 340
+        },
+        "present": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": 0.0,
+          "shared_matches_over_noise_realizations": 340
+        }
+      },
+      "shared_timing_scope": "Same matched reference events within each noise realization; descriptive mean of defined per-realization differences. Repeated synthetic events are not independent participants; inspect F1/miss/extra counts too."
     },
     {
       "cadence_spm": 120,
@@ -7413,6 +8185,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01200000000000018,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.01666666666666674,
+                "second_mae_seconds": 0.02866666666666692,
+                "second_matched_count": 30,
+                "shared_reference_count": 30
+              },
+              "present": {
+                "first_mae_seconds": 0.01200000000000018,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.01666666666666674,
+                "second_mae_seconds": 0.02866666666666692,
+                "second_matched_count": 30,
+                "shared_reference_count": 30
+              }
+            },
             "signal_sha256": "d7a2048d563b0d2450caea0442c400ba148ab5cc10787ef97858a116f4b56bbb"
           },
           "metrics": {
@@ -7469,6 +8259,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01363636363636377,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.006666666666666726,
+                "second_mae_seconds": 0.020303030303030496,
+                "second_matched_count": 33,
+                "shared_reference_count": 33
+              },
+              "present": {
+                "first_mae_seconds": 0.01363636363636377,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.006666666666666726,
+                "second_mae_seconds": 0.020303030303030496,
+                "second_matched_count": 33,
+                "shared_reference_count": 33
+              }
+            },
             "signal_sha256": "65b3b064c8d55954c01743edc66065dae086d252594813882ab484c67eaa5747"
           },
           "metrics": {
@@ -7525,6 +8333,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.012500000000000157,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.014999999999999972,
+                "second_mae_seconds": 0.02750000000000013,
+                "second_matched_count": 32,
+                "shared_reference_count": 32
+              },
+              "present": {
+                "first_mae_seconds": 0.012500000000000157,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.014999999999999972,
+                "second_mae_seconds": 0.02750000000000013,
+                "second_matched_count": 32,
+                "shared_reference_count": 32
+              }
+            },
             "signal_sha256": "fa527fbee256585fff18e8d4dc7d72bee45c7c1b3f54b33ab8f6c79861cf0310"
           },
           "metrics": {
@@ -7581,6 +8407,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01606060606060618,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.009696969696969746,
+                "second_mae_seconds": 0.025757575757575927,
+                "second_matched_count": 33,
+                "shared_reference_count": 33
+              },
+              "present": {
+                "first_mae_seconds": 0.01606060606060618,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.009696969696969746,
+                "second_mae_seconds": 0.025757575757575927,
+                "second_matched_count": 33,
+                "shared_reference_count": 33
+              }
+            },
             "signal_sha256": "5f1c7469992b649f59b0306754a881ed1469cd6f6ca4ba06fc9b69145d1552e7"
           },
           "metrics": {
@@ -7637,6 +8481,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.014705882352941365,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.013529411764705764,
+                "second_mae_seconds": 0.02823529411764713,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.014705882352941365,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.013529411764705764,
+                "second_mae_seconds": 0.02823529411764713,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "da7c86eb26ab74219d5ba828dfb85a21e1086df200c16d753ebc6846d74fc585"
           },
           "metrics": {
@@ -7693,6 +8555,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.013750000000000144,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.011250000000000024,
+                "second_mae_seconds": 0.025000000000000168,
+                "second_matched_count": 32,
+                "shared_reference_count": 32
+              },
+              "present": {
+                "first_mae_seconds": 0.013750000000000144,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.011250000000000024,
+                "second_mae_seconds": 0.025000000000000168,
+                "second_matched_count": 32,
+                "shared_reference_count": 32
+              }
+            },
             "signal_sha256": "00596b647ae53078ed51b15601ecab744000f021d498e281e811ec45f6133104"
           },
           "metrics": {
@@ -7749,6 +8629,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.017647058823529602,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.008235294117647037,
+                "second_mae_seconds": 0.02588235294117664,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.017647058823529602,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.008235294117647037,
+                "second_mae_seconds": 0.02588235294117664,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "2c0e648a820900949549e8bc08e69463fb64b3a997548552018857de53f60631"
           },
           "metrics": {
@@ -7805,6 +8703,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.015454545454545577,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.014545454545454582,
+                "second_mae_seconds": 0.03000000000000016,
+                "second_matched_count": 33,
+                "shared_reference_count": 33
+              },
+              "present": {
+                "first_mae_seconds": 0.015454545454545577,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.014545454545454582,
+                "second_mae_seconds": 0.03000000000000016,
+                "second_matched_count": 33,
+                "shared_reference_count": 33
+              }
+            },
             "signal_sha256": "4dc25bc2a22076fb5388bc153ddd6fa0cfead1e62c5da1e4bce50a9723fa0a06"
           },
           "metrics": {
@@ -7861,6 +8777,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.017058823529411904,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.016470588235294095,
+                "second_mae_seconds": 0.033529411764705995,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              },
+              "present": {
+                "first_mae_seconds": 0.017058823529411904,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.016470588235294095,
+                "second_mae_seconds": 0.033529411764705995,
+                "second_matched_count": 34,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "ccaaf141ce18093b48c82c0bd0d8939dc53a49cd1e62fd0f7e185cb4e1852b43"
           },
           "metrics": {
@@ -7917,6 +8851,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.014375000000000117,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.009375000000000078,
+                "second_mae_seconds": 0.023750000000000195,
+                "second_matched_count": 32,
+                "shared_reference_count": 32
+              },
+              "present": {
+                "first_mae_seconds": 0.014375000000000117,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.009375000000000078,
+                "second_mae_seconds": 0.023750000000000195,
+                "second_matched_count": 32,
+                "shared_reference_count": 32
+              }
+            },
             "signal_sha256": "eb1f9d0669a0650733d6ece81d71cc77526d1b57c215274047e2f36ce7543c8e"
           },
           "metrics": {
@@ -7933,7 +8885,20 @@
           "seed": 2738,
           "signal_sha256": "71244524aa20d5bfb1daa524c3e02033f847b15a87ddafbb208d498f10422ab7"
         }
-      ]
+      ],
+      "shared_event_timing_comparison": {
+        "nominal": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.012143605169340476,
+          "shared_matches_over_noise_realizations": 327
+        },
+        "present": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.012143605169340476,
+          "shared_matches_over_noise_realizations": 327
+        }
+      },
+      "shared_timing_scope": "Same matched reference events within each noise realization; descriptive mean of defined per-realization differences. Repeated synthetic events are not independent participants; inspect F1/miss/extra counts too."
     },
     {
       "cadence_spm": 120,
@@ -8040,6 +9005,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.02259259259259286,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.04370370370370346,
+                "second_mae_seconds": 0.06629629629629633,
+                "second_matched_count": 27,
+                "shared_reference_count": 27
+              },
+              "present": {
+                "first_mae_seconds": 0.02259259259259286,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.04370370370370346,
+                "second_mae_seconds": 0.06629629629629633,
+                "second_matched_count": 27,
+                "shared_reference_count": 27
+              }
+            },
             "signal_sha256": "2850a2f34321dfe16856916313cc710d556bbc81d7a58b7fb9cd8a4862b20935"
           },
           "metrics": {
@@ -8096,6 +9079,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.03000000000000002,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.02714285714285704,
+                "second_mae_seconds": 0.05714285714285706,
+                "second_matched_count": 28,
+                "shared_reference_count": 28
+              },
+              "present": {
+                "first_mae_seconds": 0.03000000000000002,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.02714285714285704,
+                "second_mae_seconds": 0.05714285714285706,
+                "second_matched_count": 28,
+                "shared_reference_count": 28
+              }
+            },
             "signal_sha256": "303a863a626948828ac7c32a8d7619e68a1bad14b62084e045eed9127fec02c6"
           },
           "metrics": {
@@ -8152,6 +9153,24 @@
               "true_positives": 33
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.023103448275862106,
+                "first_matched_count": 33,
+                "mean_first_minus_second_seconds": -0.04482758620689652,
+                "second_mae_seconds": 0.06793103448275863,
+                "second_matched_count": 30,
+                "shared_reference_count": 29
+              },
+              "present": {
+                "first_mae_seconds": 0.023103448275862106,
+                "first_matched_count": 33,
+                "mean_first_minus_second_seconds": -0.04482758620689652,
+                "second_mae_seconds": 0.06793103448275863,
+                "second_matched_count": 30,
+                "shared_reference_count": 29
+              }
+            },
             "signal_sha256": "ff6a09476e07a287215367b117bd5fcb1915cbb25f30a2d295ba4bfd7600751f"
           },
           "metrics": {
@@ -8208,6 +9227,24 @@
               "true_positives": 33
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.02629629629629628,
+                "first_matched_count": 33,
+                "mean_first_minus_second_seconds": -0.03999999999999995,
+                "second_mae_seconds": 0.06629629629629623,
+                "second_matched_count": 28,
+                "shared_reference_count": 27
+              },
+              "present": {
+                "first_mae_seconds": 0.02629629629629628,
+                "first_matched_count": 33,
+                "mean_first_minus_second_seconds": -0.03999999999999995,
+                "second_mae_seconds": 0.06629629629629623,
+                "second_matched_count": 28,
+                "shared_reference_count": 27
+              }
+            },
             "signal_sha256": "863f9319ff98ce0984b38c065abb195bf2e1bb87cd4d176800d6c0b3a2a741c1"
           },
           "metrics": {
@@ -8264,6 +9301,24 @@
               "true_positives": 32
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.022500000000000176,
+                "first_matched_count": 32,
+                "mean_first_minus_second_seconds": -0.03499999999999982,
+                "second_mae_seconds": 0.0575,
+                "second_matched_count": 26,
+                "shared_reference_count": 24
+              },
+              "present": {
+                "first_mae_seconds": 0.022500000000000176,
+                "first_matched_count": 32,
+                "mean_first_minus_second_seconds": -0.03499999999999982,
+                "second_mae_seconds": 0.0575,
+                "second_matched_count": 26,
+                "shared_reference_count": 24
+              }
+            },
             "signal_sha256": "b56648b2da804908be8bc51a987bc6b7d6c61725ea327c6073936f3496fbfaf0"
           },
           "metrics": {
@@ -8320,6 +9375,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.034615384615384645,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.032307692307692405,
+                "second_mae_seconds": 0.06692307692307706,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.034615384615384645,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.032307692307692405,
+                "second_mae_seconds": 0.06692307692307706,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "49c3f0860aa9b0d33e49b0da23444f1ddccc3c8b103bba450ba2143088ef2796"
           },
           "metrics": {
@@ -8376,6 +9449,24 @@
               "true_positives": 33
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.022000000000000214,
+                "first_matched_count": 33,
+                "mean_first_minus_second_seconds": -0.04319999999999982,
+                "second_mae_seconds": 0.06520000000000004,
+                "second_matched_count": 26,
+                "shared_reference_count": 25
+              },
+              "present": {
+                "first_mae_seconds": 0.022000000000000214,
+                "first_matched_count": 33,
+                "mean_first_minus_second_seconds": -0.04319999999999982,
+                "second_mae_seconds": 0.06520000000000004,
+                "second_matched_count": 26,
+                "shared_reference_count": 25
+              }
+            },
             "signal_sha256": "6b012365aa73fa679fcec8f8352bcdfc791a9610e156e83c498189927fe3aff0"
           },
           "metrics": {
@@ -8432,6 +9523,24 @@
               "true_positives": 32
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.03962962962962974,
+                "first_matched_count": 32,
+                "mean_first_minus_second_seconds": -0.02666666666666681,
+                "second_mae_seconds": 0.06629629629629655,
+                "second_matched_count": 29,
+                "shared_reference_count": 27
+              },
+              "present": {
+                "first_mae_seconds": 0.03962962962962974,
+                "first_matched_count": 32,
+                "mean_first_minus_second_seconds": -0.02666666666666681,
+                "second_mae_seconds": 0.06629629629629655,
+                "second_matched_count": 29,
+                "shared_reference_count": 27
+              }
+            },
             "signal_sha256": "d8b9d5fedfd0380e6ce8e187a1bdc812bbea519b12f964b38dd2010925dc93e2"
           },
           "metrics": {
@@ -8488,6 +9597,24 @@
               "true_positives": 32
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.029166666666666553,
+                "first_matched_count": 32,
+                "mean_first_minus_second_seconds": -0.024166666666666684,
+                "second_mae_seconds": 0.05333333333333324,
+                "second_matched_count": 26,
+                "shared_reference_count": 24
+              },
+              "present": {
+                "first_mae_seconds": 0.029166666666666553,
+                "first_matched_count": 32,
+                "mean_first_minus_second_seconds": -0.024166666666666684,
+                "second_mae_seconds": 0.05333333333333324,
+                "second_matched_count": 26,
+                "shared_reference_count": 24
+              }
+            },
             "signal_sha256": "651c13d8a496e37f44c5174a63dd35bbf400387dafa4716326d356ff3c6fcb8d"
           },
           "metrics": {
@@ -8544,6 +9671,24 @@
               "true_positives": 34
             },
             "present_reference_count": 34,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.020769230769230804,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.03384615384615396,
+                "second_mae_seconds": 0.054615384615384774,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              },
+              "present": {
+                "first_mae_seconds": 0.020769230769230804,
+                "first_matched_count": 34,
+                "mean_first_minus_second_seconds": -0.03384615384615396,
+                "second_mae_seconds": 0.054615384615384774,
+                "second_matched_count": 26,
+                "shared_reference_count": 26
+              }
+            },
             "signal_sha256": "4a2b03c056d8af58100b4b85a89efee0ba46df1e0759a2232a138c549fe0e31c"
           },
           "metrics": {
@@ -8560,7 +9705,20 @@
           "seed": 2738,
           "signal_sha256": "a0ce550845032540bc40007022029d517ac8817c6f58199be6e8a7569ea999ee"
         }
-      ]
+      ],
+      "shared_event_timing_comparison": {
+        "nominal": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.03508613265406365,
+          "shared_matches_over_noise_realizations": 263
+        },
+        "present": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.03508613265406365,
+          "shared_matches_over_noise_realizations": 263
+        }
+      },
+      "shared_timing_scope": "Same matched reference events within each noise realization; descriptive mean of defined per-realization differences. Repeated synthetic events are not independent participants; inspect F1/miss/extra counts too."
     },
     {
       "cadence_spm": 150,
@@ -8667,6 +9825,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01000000000000022,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.01000000000000022,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.01000000000000022,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.01000000000000022,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "c57a536ce516dc55e670e687bdd051aa1b8e74716c00c8dee8de2b732999c8e5"
           },
           "metrics": {
@@ -8723,6 +9899,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000094,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000094,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000094,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000094,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "d28d271926f38fa4973d3ab66432320ea9b856427bb5073272228eb12da9a335"
           },
           "metrics": {
@@ -8779,6 +9973,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000146,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000146,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000146,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000146,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "7c40ce7a78bff62389087157d6bc1e9e0fe6a9421cdebbac5f9254e722b27a28"
           },
           "metrics": {
@@ -8835,6 +10047,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000125,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000125,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000125,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000125,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "ab2278a0390125f71c1273385df6e27d7dd8ba776b69c0b80a91857006592af4"
           },
           "metrics": {
@@ -8891,6 +10121,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000241,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000241,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000241,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000241,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "cc783836e013335d180a95644c2755281b8b68e6375d3924c00f933e47aa3740"
           },
           "metrics": {
@@ -8947,6 +10195,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01000000000000003,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.01000000000000003,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.01000000000000003,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.01000000000000003,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "626bb3c677950b9ea222b7c57ebf7e5775eb56e34c435e5740a5a05f7997b82d"
           },
           "metrics": {
@@ -9003,6 +10269,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000167,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000167,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000167,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000167,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "961eeb349a7a38575d91e13b3ff230946577da2d09d31368ecc4a03b6994eec7"
           },
           "metrics": {
@@ -9059,6 +10343,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000094,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000094,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000094,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000094,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "793e4884c21a32ae9d1fefe507db5c4045d9c9f6a77b40e8d9b3f1caf86f2157"
           },
           "metrics": {
@@ -9115,6 +10417,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01000000000000003,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.01000000000000003,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.01000000000000003,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.01000000000000003,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "537575a0c7d8dce9b94afc4eabf4f7626aad7bd1df529de18940f6879fcff597"
           },
           "metrics": {
@@ -9171,6 +10491,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.010000000000000156,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000156,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.010000000000000156,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": 0.0,
+                "second_mae_seconds": 0.010000000000000156,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "bdf7986568b5fea6d2ed3577b8499020ffa2d92dcce7da0817636a1203dacd5f"
           },
           "metrics": {
@@ -9187,7 +10525,20 @@
           "seed": 2738,
           "signal_sha256": "167ed9881fe66a354e5ed9611510df11d9348ba71746aeb9ddbf4f75e0996af4"
         }
-      ]
+      ],
+      "shared_event_timing_comparison": {
+        "nominal": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": 0.0,
+          "shared_matches_over_noise_realizations": 420
+        },
+        "present": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": 0.0,
+          "shared_matches_over_noise_realizations": 420
+        }
+      },
+      "shared_timing_scope": "Same matched reference events within each noise realization; descriptive mean of defined per-realization differences. Repeated synthetic events are not independent participants; inspect F1/miss/extra counts too."
     },
     {
       "cadence_spm": 150,
@@ -9294,6 +10645,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.015581395348837523,
+                "first_matched_count": 43,
+                "mean_first_minus_second_seconds": -0.014418604651162648,
+                "second_mae_seconds": 0.030000000000000172,
+                "second_matched_count": 43,
+                "shared_reference_count": 43
+              },
+              "present": {
+                "first_mae_seconds": 0.014761904761905066,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.014761904761904617,
+                "second_mae_seconds": 0.02952380952380968,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "f721c57f2d39551ee5456480d6d7d469ec6835b38ca77b3d26c5625d74834c8f"
           },
           "metrics": {
@@ -9350,6 +10719,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.017441860465116373,
+                "first_matched_count": 43,
+                "mean_first_minus_second_seconds": -0.009767441860465229,
+                "second_mae_seconds": 0.0272093023255816,
+                "second_matched_count": 43,
+                "shared_reference_count": 43
+              },
+              "present": {
+                "first_mae_seconds": 0.016666666666666746,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.010000000000000115,
+                "second_mae_seconds": 0.02666666666666686,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "159ed8a6c4e4e1bb62ccee399ccb39ec915401ede03c535c7dfabe37c449d29e"
           },
           "metrics": {
@@ -9406,6 +10793,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.013333333333333504,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.013809523809523785,
+                "second_mae_seconds": 0.027142857142857288,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.013333333333333504,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.013809523809523785,
+                "second_mae_seconds": 0.027142857142857288,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "de8635bb86ea4be3da8867153f1c3ea3ab206e9dce38af03abdc9ae9dae99f22"
           },
           "metrics": {
@@ -9462,6 +10867,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.016976744186046562,
+                "first_matched_count": 43,
+                "mean_first_minus_second_seconds": -0.015348837209302262,
+                "second_mae_seconds": 0.03232558139534882,
+                "second_matched_count": 43,
+                "shared_reference_count": 43
+              },
+              "present": {
+                "first_mae_seconds": 0.01571428571428576,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.01571428571428565,
+                "second_mae_seconds": 0.03142857142857141,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "d664208f2dd40943d83df2170ed9f343e41b8c04d600471a8f12a2af3a356d8e"
           },
           "metrics": {
@@ -9518,6 +10941,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.016666666666666892,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.007619047619047329,
+                "second_mae_seconds": 0.024285714285714223,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.016666666666666892,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.007619047619047329,
+                "second_mae_seconds": 0.024285714285714223,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "c4bfd6b0642cc62dd9136f8dcdd671365812e0e30b96c8613adef0a9b23a2a74"
           },
           "metrics": {
@@ -9574,6 +11015,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.016511627906976724,
+                "first_matched_count": 43,
+                "mean_first_minus_second_seconds": -0.010697674418604707,
+                "second_mae_seconds": 0.02720930232558143,
+                "second_matched_count": 43,
+                "shared_reference_count": 43
+              },
+              "present": {
+                "first_mae_seconds": 0.015714285714285674,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.01095238095238101,
+                "second_mae_seconds": 0.026666666666666686,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "95c5a941c3fd10865828d3569aa876936308acc0c3a8ed25e5d90f688dcdcc8a"
           },
           "metrics": {
@@ -9630,6 +11089,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.012325581395348988,
+                "first_matched_count": 43,
+                "mean_first_minus_second_seconds": -0.011627906976744266,
+                "second_mae_seconds": 0.023953488372093254,
+                "second_matched_count": 43,
+                "shared_reference_count": 43
+              },
+              "present": {
+                "first_mae_seconds": 0.010952380952381099,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.011904761904761987,
+                "second_mae_seconds": 0.022857142857143086,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "f46ba10afb1a2c6e0acc3fc88232e7316db47bc5155b2cc38fb563fd917cdc5c"
           },
           "metrics": {
@@ -9686,6 +11163,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01697674418604679,
+                "first_matched_count": 43,
+                "mean_first_minus_second_seconds": -0.010697674418604492,
+                "second_mae_seconds": 0.027674418604651283,
+                "second_matched_count": 43,
+                "shared_reference_count": 43
+              },
+              "present": {
+                "first_mae_seconds": 0.01619047619047646,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.01095238095238079,
+                "second_mae_seconds": 0.02714285714285725,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "04e31872320ce66bd6ab4bd22c78cf2bcaa96060003730850be486a18d8be9e4"
           },
           "metrics": {
@@ -9742,6 +11237,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01476190476190468,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.012380952380952492,
+                "second_mae_seconds": 0.027142857142857173,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.01476190476190468,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.012380952380952492,
+                "second_mae_seconds": 0.027142857142857173,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "1e13f91781b44846ead1924d6b9cc140217d682af65c410c04c67dfa16e127bc"
           },
           "metrics": {
@@ -9798,6 +11311,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.01523809523809532,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.017619047619047656,
+                "second_mae_seconds": 0.032857142857142974,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              },
+              "present": {
+                "first_mae_seconds": 0.01523809523809532,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.017619047619047656,
+                "second_mae_seconds": 0.032857142857142974,
+                "second_matched_count": 42,
+                "shared_reference_count": 42
+              }
+            },
             "signal_sha256": "fdf4d435714c297c9a5e92a41a55508c38f04a9f41ef08663c23692869f4f950"
           },
           "metrics": {
@@ -9814,7 +11345,20 @@
           "seed": 2738,
           "signal_sha256": "4b8d0e45fa609e76dc65939d581609c21376edd81843132a0dfba9741899f095"
         }
-      ]
+      ],
+      "shared_event_timing_comparison": {
+        "nominal": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.012398671096345487,
+          "shared_matches_over_noise_realizations": 426
+        },
+        "present": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.012571428571428542,
+          "shared_matches_over_noise_realizations": 420
+        }
+      },
+      "shared_timing_scope": "Same matched reference events within each noise realization; descriptive mean of defined per-realization differences. Repeated synthetic events are not independent participants; inspect F1/miss/extra counts too."
     },
     {
       "cadence_spm": 150,
@@ -9921,6 +11465,24 @@
               "true_positives": 41
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.025121951219512457,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.036097560975609476,
+                "second_mae_seconds": 0.06121951219512193,
+                "second_matched_count": 42,
+                "shared_reference_count": 41
+              },
+              "present": {
+                "first_mae_seconds": 0.02450000000000025,
+                "first_matched_count": 41,
+                "mean_first_minus_second_seconds": -0.036999999999999714,
+                "second_mae_seconds": 0.06149999999999996,
+                "second_matched_count": 41,
+                "shared_reference_count": 40
+              }
+            },
             "signal_sha256": "874c853d65e8207254f5a4cc08abd72d0a0085248f3f0c27a55b1e3cacde423f"
           },
           "metrics": {
@@ -9977,6 +11539,24 @@
               "true_positives": 41
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.032222222222222166,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.025000000000000036,
+                "second_mae_seconds": 0.0572222222222222,
+                "second_matched_count": 36,
+                "shared_reference_count": 36
+              },
+              "present": {
+                "first_mae_seconds": 0.03171428571428563,
+                "first_matched_count": 41,
+                "mean_first_minus_second_seconds": -0.02571428571428575,
+                "second_mae_seconds": 0.057428571428571384,
+                "second_matched_count": 35,
+                "shared_reference_count": 35
+              }
+            },
             "signal_sha256": "4c465b092634382c9a5cb0e093c8f93a91aff19a1faf5c1fe32f0c03ab1ef82a"
           },
           "metrics": {
@@ -10033,6 +11613,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.022820512820512916,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.03538461538461528,
+                "second_mae_seconds": 0.058205128205128194,
+                "second_matched_count": 39,
+                "shared_reference_count": 39
+              },
+              "present": {
+                "first_mae_seconds": 0.022820512820512916,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.03538461538461528,
+                "second_mae_seconds": 0.058205128205128194,
+                "second_matched_count": 39,
+                "shared_reference_count": 39
+              }
+            },
             "signal_sha256": "d036fac50f7f44dca0084eaa4c21628e2f687c99e0f6fb17cbb1e64bb02e8a81"
           },
           "metrics": {
@@ -10089,6 +11687,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.028048780487804872,
+                "first_matched_count": 43,
+                "mean_first_minus_second_seconds": -0.03121951219512198,
+                "second_mae_seconds": 0.05926829268292685,
+                "second_matched_count": 41,
+                "shared_reference_count": 41
+              },
+              "present": {
+                "first_mae_seconds": 0.026999999999999986,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.03200000000000003,
+                "second_mae_seconds": 0.05900000000000001,
+                "second_matched_count": 40,
+                "shared_reference_count": 40
+              }
+            },
             "signal_sha256": "926060ff24eb0128a14f90a80b92381e7120ee84ff4158fb6e22b8ba8cb1c47f"
           },
           "metrics": {
@@ -10145,6 +11761,24 @@
               "true_positives": 41
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.027714285714285834,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.02342857142857132,
+                "second_mae_seconds": 0.05114285714285716,
+                "second_matched_count": 36,
+                "shared_reference_count": 35
+              },
+              "present": {
+                "first_mae_seconds": 0.026470588235294232,
+                "first_matched_count": 41,
+                "mean_first_minus_second_seconds": -0.024117647058823417,
+                "second_mae_seconds": 0.05058823529411765,
+                "second_matched_count": 35,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "9d419fcabf6faeb3040f402709f9b32f19b881defba1d9df095667495fc219c9"
           },
           "metrics": {
@@ -10201,6 +11835,24 @@
               "true_positives": 39
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.033999999999999864,
+                "first_matched_count": 40,
+                "mean_first_minus_second_seconds": -0.029714285714285842,
+                "second_mae_seconds": 0.06371428571428571,
+                "second_matched_count": 37,
+                "shared_reference_count": 35
+              },
+              "present": {
+                "first_mae_seconds": 0.033529411764705724,
+                "first_matched_count": 39,
+                "mean_first_minus_second_seconds": -0.030588235294117777,
+                "second_mae_seconds": 0.0641176470588235,
+                "second_matched_count": 36,
+                "shared_reference_count": 34
+              }
+            },
             "signal_sha256": "012772ab394f9343bf63f9191cab303f03482382a16975c272bf019370705507"
           },
           "metrics": {
@@ -10257,6 +11909,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.02052631578947375,
+                "first_matched_count": 43,
+                "mean_first_minus_second_seconds": -0.031578947368421074,
+                "second_mae_seconds": 0.05210526315789482,
+                "second_matched_count": 38,
+                "shared_reference_count": 38
+              },
+              "present": {
+                "first_mae_seconds": 0.01918918918918925,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.032432432432432455,
+                "second_mae_seconds": 0.051621621621621705,
+                "second_matched_count": 37,
+                "shared_reference_count": 37
+              }
+            },
             "signal_sha256": "d56a67f8213b4d63b0fa962b82d78f4832c9cf6ebde46f7dc65f3bd296b8882a"
           },
           "metrics": {
@@ -10313,6 +11983,24 @@
               "true_positives": 38
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.03055555555555586,
+                "first_matched_count": 39,
+                "mean_first_minus_second_seconds": -0.03111111111111087,
+                "second_mae_seconds": 0.06166666666666673,
+                "second_matched_count": 40,
+                "shared_reference_count": 36
+              },
+              "present": {
+                "first_mae_seconds": 0.030000000000000294,
+                "first_matched_count": 38,
+                "mean_first_minus_second_seconds": -0.03199999999999975,
+                "second_mae_seconds": 0.06200000000000005,
+                "second_matched_count": 39,
+                "shared_reference_count": 35
+              }
+            },
             "signal_sha256": "329cb1121f3d0d553c999a4b086acfff1e31b89ea90305fdcf1efeae7b345a36"
           },
           "metrics": {
@@ -10369,6 +12057,24 @@
               "true_positives": 36
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.0348484848484849,
+                "first_matched_count": 36,
+                "mean_first_minus_second_seconds": -0.02000000000000013,
+                "second_mae_seconds": 0.05484848484848503,
+                "second_matched_count": 38,
+                "shared_reference_count": 33
+              },
+              "present": {
+                "first_mae_seconds": 0.0348484848484849,
+                "first_matched_count": 36,
+                "mean_first_minus_second_seconds": -0.02000000000000013,
+                "second_mae_seconds": 0.05484848484848503,
+                "second_matched_count": 38,
+                "shared_reference_count": 33
+              }
+            },
             "signal_sha256": "93d9e999d324eade06eccd1c6ccb2429799495ff20449521f01bf01f7fabe08b"
           },
           "metrics": {
@@ -10425,6 +12131,24 @@
               "true_positives": 42
             },
             "present_reference_count": 42,
+            "shared_timing": {
+              "nominal": {
+                "first_mae_seconds": 0.025000000000000095,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.03399999999999989,
+                "second_mae_seconds": 0.05899999999999999,
+                "second_matched_count": 40,
+                "shared_reference_count": 40
+              },
+              "present": {
+                "first_mae_seconds": 0.025000000000000095,
+                "first_matched_count": 42,
+                "mean_first_minus_second_seconds": -0.03399999999999989,
+                "second_mae_seconds": 0.05899999999999999,
+                "second_matched_count": 40,
+                "shared_reference_count": 40
+              }
+            },
             "signal_sha256": "584b2dbb339202893729ddf3e9261d634b041434610bba8d6124f92f1ddf4281"
           },
           "metrics": {
@@ -10441,17 +12165,30 @@
           "seed": 2738,
           "signal_sha256": "afcdc6ecd372067587326b9bdc99add87a8c8d720ad9082d804f96943790bb4d"
         }
-      ]
+      ],
+      "shared_event_timing_comparison": {
+        "nominal": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.02975346041777359,
+          "shared_matches_over_noise_realizations": 374
+        },
+        "present": {
+          "defined_noise_pairs": 10,
+          "mean_prominence_minus_fixed_height_seconds": -0.03032372158842742,
+          "shared_matches_over_noise_realizations": 367
+        }
+      },
+      "shared_timing_scope": "Same matched reference events within each noise realization; descriptive mean of defined per-realization differences. Repeated synthetic events are not independent participants; inspect F1/miss/extra counts too."
     }
   ],
   "noise_replicate_protocol": "Ten predeclared noise seeds seed+1000 through seed+1009 per cadence/noise cell, fixed regular event times and detector. Within-cell noise-only sensitivity, not subject/population uncertainty or confidence intervals. Seed realizations are paired across cells; do not pool cells as independent samples. Exact signals regenerate from config and each stored seed. Each replicate also adds the fixed motion burst to the same signal; original-minus-motion F1 summaries preserve pairing and may be negative. No confidence intervals or subject-population inference.",
   "schema_version": 1,
   "signal_gap_protocol": "Base regular-timing signals have samples in [0.4*duration,0.5*duration) replaced by constant 1 g, timestamps retained. This is a finite flattening surrogate, not real missing-value handling. Reproduce full-precision masked signals from the generator/config and stated mask. Base data.csv is rounded and does not reproduce full-precision signal hashes. Nominal references include gap centers; present references exclude them. Boundary/filter peaks can match nominal slots without recovering signal.",
   "source_files_sha256": {
-    "pipeline.py": "0b406bc02dd4d88dc7877af2489ac0741f2e3c858075100368188b88e78ea4da",
+    "pipeline.py": "493bb33ff29747948371b05e03c7c5b75a0407bbf04e2d3c3d3fdd6e9fe64668",
     "src/gait_summary.py": "83908a6153884206a2487127513343322762390a5847ff95c4d16d74f6fedb57",
     "src/step_detection.py": "7c779cb1f5696586be7f51aa1e8c6d6e6cead1ab89e3170ca777128757a69187"
   },
-  "source_sha256": "0b406bc02dd4d88dc7877af2489ac0741f2e3c858075100368188b88e78ea4da",
+  "source_sha256": "493bb33ff29747948371b05e03c7c5b75a0407bbf04e2d3c3d3fdd6e9fe64668",
   "summary_interpretation": "interval_cv_percent retains population SD (ddof=0). sample_interval_cv_percent uses sample SD (ddof=1) only with >=2 intervals; interval_count makes sample size explicit. Neither estimates clinical fall risk."
 }

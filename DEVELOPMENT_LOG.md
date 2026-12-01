@@ -92,3 +92,10 @@ Pre-push evidence: 49 full-suite tests passed, pipeline generation and independe
 Exact rational accumulation of measured absolute errors preserves the secondary matching objective without floating sum overflow; statistics.mean keeps a representable timing MAE finite. Reject boolean timestamps/tolerance. This remains ordered one-to-one synthetic event evaluation, not participant validation. Independent analytic/boundary tests added. Full-suite and artifact validation recorded before publication.
 
 Pre-push validation: 52 full tests passed; pipeline generation and independent --verify passed; git diff --check passed. Primary generated data bytes unchanged.
+
+
+## 2026-12-01 — Shared-event timing comparison
+
+Match both detectors independently, then intersect reference-event indices before comparing their timing errors on flattened-gap scenarios. Preserve per-detector matched counts and undefined disjoint cases; descriptive mean across predeclared noise realizations, not participant uncertainty. Existing own-match metrics and F1 remain visible. Independent analytic/oracle and boundary tests added. Full-suite/artifact evidence recorded before publication.
+
+Pre-push evidence: 54 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated input bytes unchanged.
