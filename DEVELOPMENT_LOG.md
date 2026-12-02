@@ -99,3 +99,11 @@ Pre-push validation: 52 full tests passed; pipeline generation and independent -
 Match both detectors independently, then intersect reference-event indices before comparing their timing errors on flattened-gap scenarios. Preserve per-detector matched counts and undefined disjoint cases; descriptive mean across predeclared noise realizations, not participant uncertainty. Existing own-match metrics and F1 remain visible. Independent analytic/oracle and boundary tests added. Full-suite/artifact evidence recorded before publication.
 
 Pre-push evidence: 54 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated input bytes unchanged.
+
+## 2026-12-02
+
+Added signed detected-minus-reference timing bias on the existing optimal matches; positive means late, null when no matches. No event reassignment or synthetic generator changes.
+
+Next: retain predeclared comparisons; verify public release provenance before data integration.
+
+Validation: 55 full-suite tests passed before publication; pipeline generation and independent --verify passed. Scoped diff and whitespace checks passed. Workflows unchanged; existing workflow policy tests passed. No real patient data, holdout tuning or clinical claims.

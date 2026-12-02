@@ -110,3 +110,9 @@ Shared-event timing comparison. Match both detectors independently, then interse
 
 1. Review these fixed comparisons and model assumptions before expanding methods.
 2. Review exact public release/terms/checksums and participant mapping before real-data integration.
+
+## 2026-12-02
+
+Added signed detected-minus-reference timing bias on the existing optimal matches; positive means late, null when no matches. No event reassignment or synthetic generator changes.
+
+Next: retain predeclared comparisons; verify public release provenance before data integration.

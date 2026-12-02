@@ -59,7 +59,8 @@ def event_metrics(reference, detected, tolerance):
     return dict(true_positives=tp,false_positives=len(det)-tp,false_negatives=len(ref)-tp,
                 precision=tp/len(det) if det else None,recall=tp/len(ref) if ref else None,
                 f1=2*tp/(len(ref)+len(det)) if ref or det else None,
-                timing_mae_seconds=statistics.mean(errors) if tp else None)
+                timing_mae_seconds=statistics.mean(errors) if tp else None,
+                timing_bias_seconds=statistics.mean(det[j]-ref[i] for i,j in pairs) if tp else None)
 
 
 def shared_reference_timing(reference,first,second,tolerance):

@@ -96,4 +96,4 @@ Ten predeclared noise seeds per fixed cadence/noise cell; same analytic event ti
 | 150 | 0.06 | 10 | 0.9802 | 0.9691 | 0.9895 |
 | 150 | 0.12 | 10 | 0.9465 | 0.8817 | 0.9792 |
 
-Result SHA-256: `20411cbf00c09dbf539ced98c85968c0b688b411e27243e7fdc1bff45082f410`
+Result SHA-256: `ef58a39f3a65ac4300f0a74d107847082b7cfb325e91467568b49d4c417b84f8`
