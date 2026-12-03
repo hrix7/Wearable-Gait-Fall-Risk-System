@@ -60,7 +60,10 @@ def event_metrics(reference, detected, tolerance):
                 precision=tp/len(det) if det else None,recall=tp/len(ref) if ref else None,
                 f1=2*tp/(len(ref)+len(det)) if ref or det else None,
                 timing_mae_seconds=statistics.mean(errors) if tp else None,
-                timing_bias_seconds=statistics.mean(det[j]-ref[i] for i,j in pairs) if tp else None)
+                timing_bias_seconds=statistics.mean(det[j]-ref[i] for i,j in pairs) if tp else None,
+                early_matches=sum(det[j]<ref[i] for i,j in pairs),
+                exact_matches=sum(det[j]==ref[i] for i,j in pairs),
+                late_matches=sum(det[j]>ref[i] for i,j in pairs))
 
 
 def shared_reference_timing(reference,first,second,tolerance):

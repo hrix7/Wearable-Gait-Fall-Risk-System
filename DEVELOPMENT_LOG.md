@@ -107,3 +107,11 @@ Added signed detected-minus-reference timing bias on the existing optimal matche
 Next: retain predeclared comparisons; verify public release provenance before data integration.
 
 Validation: 55 full-suite tests passed before publication; pipeline generation and independent --verify passed. Scoped diff and whitespace checks passed. Workflows unchanged; existing workflow policy tests passed. No real patient data, holdout tuning or clinical claims.
+
+## 2026-12-03
+
+Partition matched events into early, exactly aligned and late counts so cancelling signed timing biases remain interpretable. Existing optimal matches/tolerance unchanged. Primary synthetic generators/seeds unchanged.
+
+Next: review model assumptions and documented public release provenance before integration.
+
+Validation: 56 full-suite tests passed before publication. Generated artifacts and independent pipeline --verify matched; new analytic regression fixture passed. Scoped diff/whitespace checks and existing workflow policy tests passed. Workflows, action pins and permissions unchanged. No patient data, paid resources, tuning on holdout data or clinical validation claim.

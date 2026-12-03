@@ -116,3 +116,9 @@ Shared-event timing comparison. Match both detectors independently, then interse
 Added signed detected-minus-reference timing bias on the existing optimal matches; positive means late, null when no matches. No event reassignment or synthetic generator changes.
 
 Next: retain predeclared comparisons; verify public release provenance before data integration.
+
+## 2026-12-03
+
+Partition matched events into early, exactly aligned and late counts so cancelling signed timing biases remain interpretable. Existing optimal matches/tolerance unchanged. Primary synthetic generators/seeds unchanged.
+
+Next: review model assumptions and documented public release provenance before integration.

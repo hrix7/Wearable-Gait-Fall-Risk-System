@@ -21,3 +21,9 @@ November 30 numerical correction: Exact rational accumulation of measured absolu
 December 1 method extension: Match both detectors independently, then intersect reference-event indices before comparing their timing errors on flattened-gap scenarios. Preserve per-detector matched counts and undefined disjoint cases; descriptive mean across predeclared noise realizations, not participant uncertainty. Existing own-match metrics and F1 remain visible. Primary generated inputs and source seeds unchanged.
 
 Signed timing bias is the mean detected-minus-reference time over matched events; positive is late. It can cancel opposing errors and must be read with MAE and match/miss counts. Synthetic only.
+
+## 2026-12-03
+
+Partition matched events into early, exactly aligned and late counts so cancelling signed timing biases remain interpretable. Existing optimal matches/tolerance unchanged. Primary synthetic generators/seeds unchanged.
+
+Next: review model assumptions and documented public release provenance before integration.
