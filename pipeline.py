@@ -95,11 +95,17 @@ def validate(config):
             raise ValueError(name+' must contain finite nonnegative numbers')
     if any(v <= 0 or v >= config['sample_rate_hz']*30 for v in config['cadences_spm']):
         raise ValueError('cadences must be positive and have at least two samples per step')
+    if not math.isfinite(config['duration_seconds']*config['sample_rate_hz']):
+        raise ValueError('representable sample count required')
     if type(config['seed']) is not int:
         raise ValueError('seed must be an integer')
 
 
 def generate(config, cadence, noise, jitter_half_width=0):
+    validate(config)
+    numeric=lambda v:not isinstance(v,bool) and isinstance(v,(int,float)) and math.isfinite(v)
+    if not numeric(cadence) or not 0<cadence<config['sample_rate_hz']*30 or not numeric(noise) or noise<0 or not numeric(jitter_half_width):
+        raise ValueError('finite supported cadence, nonnegative noise and numeric jitter required')
     # Analytic pulse centers define truth independently of the detector.
     fs=config['sample_rate_hz']; count=round(config['duration_seconds']*fs)
     truth=[]; t=.75

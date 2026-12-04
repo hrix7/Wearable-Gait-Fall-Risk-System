@@ -115,3 +115,11 @@ Partition matched events into early, exactly aligned and late counts so cancelli
 Next: review model assumptions and documented public release provenance before integration.
 
 Validation: 56 full-suite tests passed before publication. Generated artifacts and independent pipeline --verify matched; new analytic regression fixture passed. Scoped diff/whitespace checks and existing workflow policy tests passed. Workflows, action pins and permissions unchanged. No patient data, paid resources, tuning on holdout data or clinical validation claim.
+
+## 2026-12-04
+
+Validate direct generator inputs and representable sample counts before using RNG or allocating samples. Unsupported cadence, negative/bool noise and ambiguous jitter fail explicitly; primary valid generators unchanged.
+
+Next: continue meaningful numerical/model checks and reviewed public-data prerequisites; no parameter/seed churn.
+
+Validation: 57 full tests passed, including the new independent regression fixture(s). Pipeline generation and independent --verify passed before publication. Scoped source/test diff and whitespace checks passed; existing workflow policy tests passed. Workflows/pins/permissions unchanged. No seeds, scientific acceptance criteria, primary data or holdout sets changed; no clinical claim.

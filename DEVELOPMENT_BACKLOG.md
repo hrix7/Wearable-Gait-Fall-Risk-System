@@ -122,3 +122,9 @@ Next: retain predeclared comparisons; verify public release provenance before da
 Partition matched events into early, exactly aligned and late counts so cancelling signed timing biases remain interpretable. Existing optimal matches/tolerance unchanged. Primary synthetic generators/seeds unchanged.
 
 Next: review model assumptions and documented public release provenance before integration.
+
+## 2026-12-04
+
+Validate direct generator inputs and representable sample counts before using RNG or allocating samples. Unsupported cadence, negative/bool noise and ambiguous jitter fail explicitly; primary valid generators unchanged.
+
+Next: continue meaningful numerical/model checks and reviewed public-data prerequisites; no parameter/seed churn.
